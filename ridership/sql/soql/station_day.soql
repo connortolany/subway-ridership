@@ -1,0 +1,13 @@
+-- Socrata SoQL, run on data.ny.gov's server, one request per calendar month.
+-- Paid entries by station complex x day x mode, summed over payment method and fare class.
+-- n_rows = source rows (hour x payment method x fare class) behind each total.
+-- {start}, {end} and {offset} are filled in by ridership/scripts/03_download_ridership.R.
+SELECT station_complex_id, station_complex, borough, transit_mode,
+       date_trunc_ymd(transit_timestamp) AS day,
+       sum(ridership) AS entries,
+       sum(transfers) AS transfers,
+       count(*) AS n_rows
+WHERE transit_timestamp >= '{start}T00:00:00' AND transit_timestamp < '{end}T00:00:00'
+GROUP BY station_complex_id, station_complex, borough, transit_mode, day
+ORDER BY day, station_complex_id, transit_mode, station_complex, borough
+LIMIT 50000 OFFSET {offset}

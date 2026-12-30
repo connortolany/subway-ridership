@@ -1,0 +1,13 @@
+-- Socrata SoQL, run on data.ny.gov's server, one request per calendar month.
+-- Paid entries by station complex x day x mode x payment method (MetroCard or OMNY), summed over
+-- fare class. Used to scale MetroCard entries to the MTA's official totals (09_recovery.sql);
+-- its sums by station-day must equal station_day.soql's (checked in 07_validate.sql).
+-- {start}, {end} and {offset} are filled in by ridership/scripts/03_download_ridership.R.
+SELECT station_complex_id, transit_mode, payment_method,
+       date_trunc_ymd(transit_timestamp) AS day,
+       sum(ridership) AS entries,
+       count(*) AS n_rows
+WHERE transit_timestamp >= '{start}T00:00:00' AND transit_timestamp < '{end}T00:00:00'
+GROUP BY station_complex_id, transit_mode, payment_method, day
+ORDER BY day, station_complex_id, transit_mode, payment_method
+LIMIT 50000 OFFSET {offset}

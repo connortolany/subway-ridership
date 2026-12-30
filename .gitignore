@@ -1,0 +1,9 @@
+# Downloaded or rebuilt by ridership/run_pipeline.sh
+/data/
+/ridership/data/
+/ridership/notes/
+/ridership/source_docs/
+.Rhistory
+.RData
+.Rproj.user/
+.DS_Store

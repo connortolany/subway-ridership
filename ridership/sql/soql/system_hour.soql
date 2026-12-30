@@ -1,0 +1,11 @@
+-- Socrata SoQL, one request per calendar month.
+-- Systemwide entries by hour x mode, with how many station complexes recorded any entries that hour.
+-- Used to find hours missing from the data (a feed outage shows as a hole or a drop in n_stations).
+SELECT transit_timestamp AS hour, transit_mode,
+       sum(ridership) AS entries,
+       sum(transfers) AS transfers,
+       count(DISTINCT station_complex_id) AS n_stations
+WHERE transit_timestamp >= '{start}T00:00:00' AND transit_timestamp < '{end}T00:00:00'
+GROUP BY transit_timestamp, transit_mode
+ORDER BY hour, transit_mode
+LIMIT 50000 OFFSET {offset}

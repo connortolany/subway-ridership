@@ -1,0 +1,20 @@
+-- Socrata SoQL, run on data.ny.gov's server, one request per calendar month.
+-- Paid entries by station complex x day x mode x time of day, summed over payment method and fare
+-- class. Time of day is the hour the entries were recorded in (local clock time), grouped into the
+-- five periods: overnight 0-6, AM peak 6-10, midday 10-16, PM peak 16-20, evening 20-24.
+-- The five periods of a station-day add up to its station_day.soql total.
+-- n_rows = source rows (hour x payment method x fare class) behind each total.
+-- {start}, {end} and {offset} are filled in by ridership/scripts/03_download_ridership.R.
+SELECT station_complex_id, transit_mode,
+       date_trunc_ymd(transit_timestamp) AS day,
+       case(date_extract_hh(transit_timestamp) < 6, 'overnight',
+            date_extract_hh(transit_timestamp) < 10, 'am_peak',
+            date_extract_hh(transit_timestamp) < 16, 'midday',
+            date_extract_hh(transit_timestamp) < 20, 'pm_peak',
+            true, 'evening') AS period,
+       sum(ridership) AS entries,
+       count(*) AS n_rows
+WHERE transit_timestamp >= '{start}T00:00:00' AND transit_timestamp < '{end}T00:00:00'
+GROUP BY station_complex_id, transit_mode, day, period
+ORDER BY day, station_complex_id, transit_mode, period
+LIMIT 50000 OFFSET {offset}

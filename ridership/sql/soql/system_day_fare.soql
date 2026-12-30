@@ -1,0 +1,10 @@
+-- Socrata SoQL, one request per calendar month.
+-- Systemwide entries by day x mode x payment method x fare class.
+-- Used to explain differences from the MTA's official daily totals.
+SELECT date_trunc_ymd(transit_timestamp) AS day, transit_mode, payment_method, fare_class_category,
+       sum(ridership) AS entries,
+       sum(transfers) AS transfers
+WHERE transit_timestamp >= '{start}T00:00:00' AND transit_timestamp < '{end}T00:00:00'
+GROUP BY day, transit_mode, payment_method, fare_class_category
+ORDER BY day, transit_mode, payment_method, fare_class_category
+LIMIT 50000 OFFSET {offset}

@@ -1,0 +1,101 @@
+station_complex_id|number|boro|segment|station|full_station|direction|closed|opened
+391|1|Bx|Lexington Av. (Non-CBD)|138 St-Grand Concourse (4,5)|138 St-Grand Concourse (4,5)|Bronx-bound|2019-11-18|
+218|2|Bx|Concourse|167 St (B,D)|167 St (B,D)|Both|2018-08-27|2019-01-09
+216|3|Bx|Concourse|174-175 Sts (B,D)|174-175 Sts (B,D)|Both|2018-08-13|2018-12-26
+294|4|Bx|Upper Broadway|238 St (1)|238 St (1)|Both|2018-09-04|2019-01-02
+361|5|Bx|Pelham|Buhre Av (6)|Buhre Av (6)|Both|2014-07-05|2015-04-27
+365|6|Bx|Pelham|Castle Hill Av (6)|Castle Hill Av (6)|Both|2013-10-05|2014-05-04
+444|7|Bx|Dyre Av|Gun Hill Rd (5)|Gun Hill Rd (5)|Dyre Av-bound|2019-03-01|2019-08-31
+444|8|Bx|Dyre Av|Gun Hill Rd (5)|Gun Hill Rd (5)|Manhattan-bound|2019-09-14|
+372|9|Bx|Pelham|Longwood Av (6)|Longwood Av (6)|Manhattan-bound|2019-02-03|
+362|10|Bx|Pelham|Middletown Rd (6)|Middletown Rd (6)|Both|2013-10-05|2014-05-04
+416|11|Bx|White Plains Rd.|Wakefield-241 St (2)|Wakefield-241 St (2)|Both|2014-08-10|2014-08-26
+364|12|Bx|Pelham|Zerega Av (6)|Zerega Av (6)|Both|2014-07-05|2015-04-27
+74|13|Bk|Sea Beach|18 Av (N)|18 Av (N)|Manhattan-bound|2016-01-18|2017-05-22
+74|14|Bk|Sea Beach|18 Av (N)|18 Av (N)|Coney Is-bound|2017-07-31|2019-07-01
+75|15|Bk|Sea Beach|20 Av (N)|20 Av (N)|Manhattan-bound|2016-01-18|2017-05-22
+75|16|Bk|Sea Beach|20 Av (N)|20 Av (N)|Coney Is-bound|2017-07-31|2019-07-01
+34|17|Bk|4 Av|53 St (R)|53 St (R)|Both|2017-03-27|2017-09-08
+79|18|Bk|Sea Beach|86 St (N)|86 St (N)|Manhattan-bound|2016-01-18|2017-05-22
+79|19|Bk|Sea Beach|86 St (N)|86 St (N)|Coney Is-bound|2017-07-31|2018-10-29
+133|20|Bk|Canarsie|Atlantic Av (L)|Atlantic Av (L)|Both|2015-10-12|2016-02-01
+246|21|Bk|Culver|Avenue I (F)|Avenue I (F)|Coney Is-bound|2016-06-07|2017-05-01
+246|22|Bk|Culver|Avenue I (F)|Avenue I (F)|Manhattan-bound|2017-05-22|2018-07-30
+248|23|Bk|Culver|Avenue N (F)|Avenue N (F)|Coney Is-bound|2016-06-07|2017-05-01
+248|24|Bk|Culver|Avenue N (F)|Avenue N (F)|Manhattan-bound|2017-05-22|2018-07-30
+249|25|Bk|Culver|Avenue P (F)|Avenue P (F)|Coney Is-bound|2016-06-07|2017-05-01
+249|26|Bk|Culver|Avenue P (F)|Avenue P (F)|Manhattan-bound|2017-05-22|2018-07-30
+251|27|Bk|Culver|Avenue U (F)|Avenue U (F)|Coney Is-bound|2016-06-07|2017-05-01
+251|28|Bk|Culver|Avenue U (F)|Avenue U (F)|Manhattan-bound|2017-05-22|2018-07-30
+78|29|Bk|Sea Beach|Avenue U (N)|Avenue U (N)|Manhattan-bound|2016-01-18|2017-05-22
+78|30|Bk|Sea Beach|Avenue U (N)|Avenue U (N)|Coney Is-bound|2017-07-31|2018-10-29
+252|31|Bk|Culver|Avenue X (F)|Avenue X (F)|Coney Is-bound|2016-06-07|2017-05-01
+252|32|Bk|Culver|Avenue X (F)|Avenue X (F)|Manhattan-bound|2015-06-29|2015-12-27
+247|33|Bk|Culver|Bay Pkwy (F)|Bay Pkwy (F)|Coney Is-bound|2016-06-07|2017-05-01
+247|34|Bk|Culver|Bay Pkwy (F)|Bay Pkwy (F)|Manhattan-bound|2017-05-22|2018-07-30
+36|35|Bk|4 Av|Bay Ridge Ave (R)|Bay Ridge Av (R)|Both|2017-05-01|2017-10-13
+45|36|Bk|Brighton|Beverley Rd (Q)|Beverley Rd (Q)|Coney Is-bound|2014-02-24|2014-06-05
+114|37|Bk|Myrtle|Central Av (M)|Central Av (M)|Both|2017-09-02|2018-04-30
+243|38|Bk|Culver|Church Av (F,G)|Church Av (F,G)|Church Av-bound|2018-12-03|2018-12-31
+46|39|Bk|Brighton|Cortelyou Rd (Q)|Cortelyou Rd (Q)|Coney Is-bound|2014-02-24|2014-06-13
+244|40|Bk|Culver|Ditmas Av (F)|Ditmas Av (F)|Manhattan-bound|2015-06-29|2015-11-02
+244|41|Bk|Culver|Ditmas Av (F)|Ditmas Av (F)|Coney Is-bound|2016-01-25|2016-05-02
+341|42|Bk|Eastern Pkwy|Eastern Pkwy-Brooklyn Museum (2,3)|Eastern Pkwy-Brooklyn Museum (2,3)|Brooklyn-bound|2019-03-25|
+72|43|Bk|Sea Beach|Fort Hamilton Pkwy (N)|Fort Hamilton Pkwy (N)|Manhattan-bound|2016-01-18|2017-05-22
+72|44|Bk|Sea Beach|Fort Hamilton Pkwy (N)|Fort Hamilton Pkwy (N)|Coney Is-bound|2017-07-31|2019-07-01
+283|45|Bk|Crosstown|Greenpoint Av (G)|Greenpoint Av (G)|Both|2014-07-25|2014-09-02
+349|46|Bk|New Lots Av|Junius St (3)|Junius St (3)|Both|2016-10-03|2017-06-18
+77|47|Bk|Sea Beach|Kings Hwy (N)|Kings Hwy (N)|Manhattan-bound|2016-01-18|2017-05-22
+77|48|Bk|Sea Beach|Kings Hwy (N)|Kings Hwy (N)|Coney Is-bound|2017-07-31|2018-10-29
+113|49|Bk|Myrtle|Knickerbocker Av (M)|Knickerbocker Av (M)|Both|2017-09-02|2018-04-30
+253|50|Bk|Culver|Neptune Av (F)|Neptune Av (F)|Both|2014-11-21|2014-12-01
+56|53|Bk|Brighton|Ocean Pkwy (Q)|Ocean Pkwy (Q)|Both|2014-11-21|2014-12-01
+43|54|Bk|Brighton|Parkside Av (Q)|Parkside Av (Q)|Coney Is-bound|2014-02-24|2014-06-19
+350|55|Bk|New Lots Av|Pennsylvania Av (3)|Pennsylvania Av (3)|Both|2016-04-11|2016-09-19
+350|56|Bk|New Lots Av|Pennsylvania Av (3)|Pennsylvania Av (3)|Both|2016-10-27|2017-03-03
+30|57|Bk|4 Av|Prospect Av (R)|Prospect Av (R)|Both|2017-06-01|2017-11-02
+348|58|Bk|New Lots Av|Rockaway Av (3)|Rockaway Av (3)|Both|2015-04-20|2016-03-28
+347|59|Bk|New Lots Av|Saratoga Av (3)|Saratoga Av (3)|Both|2016-04-11|2016-09-19
+346|60|Bk|New Lots Av|Sutter Av-Rutland Rd (3)|Sutter Av-Rutland Rd (3)|Both|2016-10-03|2017-06-18
+351|61|Bk|New Lots Av|Van Siclen Av (3)|Van Siclen Av (3)|Both|2015-04-20|2016-03-28
+130|63|Bk|Canarsie|Wilson Av (L)|Wilson Av (L)|Both|2016-04-18|2016-05-31
+395|64|M|Lexington Av. (Non-CBD)|103 St (6)|103 St (6)|Downtown|2015-05-04|2015-09-11
+395|65|M|Lexington Av. (Non-CBD)|103 St (6)|103 St (6)|Uptown|2016-01-25|2016-05-23
+437|66|M|Lenox Ave.|145 St (3)|145 St (3)|Both|2018-07-23|2018-11-28
+149|67|M|Washington Heights|163 St-Amsterdam Av (C)|163 St-Amsterdam Av (C)|Both|2018-03-12|2018-09-29
+228|69|M|6 Ave.|23 St (F,M)|23 St (F,M)|Both|2018-07-23|2018-11-29
+404|70|M|Lexington Ave. (CBD)|28 St (6)|28 St (6)|Both|2018-07-16|2019-01-14
+328|75|M|Broadway/7 Av (CBD)|WTC Cortlandt (1)|WTC Cortlandt (1)|Both|2001-09-11|2018-09-08
+193|76|Q|Lefferts Blvd|104 St (A)|104 St (A)|Queens-bound|2014-05-12|2014-09-29
+193|77|Q|Lefferts Blvd|104 St (A)|104 St (A)|Manhattan-bound|2014-10-13|2015-02-02
+82|78|Q|Jamaica|104 St (J)|104 St (J,Z)|Manhattan-bound|2017-03-13|2018-04-11
+82|79|Q|Jamaica|104 St (J)|104 St (J,Z)|Jamaica-bound|2018-07-23|2018-12-22
+194|80|Q|Lefferts Blvd|111 St (A)|111 St (A)|Jamaica-bound|2015-09-08|2015-12-13
+194|81|Q|Lefferts Blvd|111 St (A)|111 St (A)|Manhattan-bound|2015-12-28|2016-04-04
+81|82|Q|Jamaica|111 St (J)|111 St (J)|Both|2019-01-14|2019-06-11
+80|83|Q|Jamaica|121 St (J)|121 St (J,Z)|Manhattan-bound|2017-02-06|2017-12-31
+80|84|Q|Jamaica|121 St (J)|121 St (J,Z)|Jamaica-bound|2018-02-12|2018-11-13
+282|85|Q|Crosstown|21 St (G)|21 St (G)|Both|2014-07-25|2014-09-02
+3|86|Q|Asoria|30 Av (N,W)|30 Av (N,W)|Both|2017-10-23|2018-06-25
+5|87|Q|Astoria|36 Av (N,W)|36 Av (N,W)|Both|2017-10-23|2018-06-25
+6|88|Q|Astoria|39 Av-Dutch Kills (N,W)|39 Av-Dutch Kills (N,W)|Both|2018-07-02|2019-01-28
+190|89|Q|Fulton St|80 St (A)|80 St (A)|Queens-bound|2015-09-08|2015-12-13
+190|90|Q|Fulton St|80 St (A)|80 St (A)|Manhattan-bound|2015-12-28|2016-04-04
+191|91|Q|Fulton St|88 St (A)|88 St (A)|Queens-bound|2014-05-12|2014-09-29
+191|92|Q|Fulton St|88 St (A)|88 St (A)|Manhattan-bound|2014-10-13|2015-02-02
+2|93|Q|Astoria|Astoria Blvd (N,W)|Astoria Blvd (N,W)|Both|2019-03-17|2019-12-19
+4|94|Q|Astoria|Broadway (N,W)|Broadway (N,W)|Both|2018-07-02|2019-01-24
+110|95|Q|Myrtle|Forest Av (M)|Forest Av (M)|Both|2017-07-01|2017-08-31
+109|96|Q|Myrtle|Fresh Pond Rd (M)|Fresh Pond Rd (M)|Both|2017-07-01|2017-08-31
+108|97|Q|Myrtle|Middle Village-Metropolitan Av (M)|Middle Village-Metropolitan Av (M)|Both|2017-07-01|2017-08-31
+192|98|Q|Fulton St|Rockaway Blvd (A)|Rockaway Blvd (A)|Queens-bound|2015-02-09|2015-05-29
+192|99|Q|Fulton St|Rockaway Blvd (A)|Rockaway Blvd (A)|Manhattan-bound|2015-06-01|2015-08-28
+111|100|Q|Myrtle|Seneca Av (M)|Seneca Av (M)|Both|2017-07-01|2017-08-31
+615|51|Bk|Sea Beach|New Utrecht Ave (N)|New Utrecht Av (N)/62 St (D)|Manhattan-bound|2016-01-18|2017-05-22
+615|52|Bk|Sea Beach|New Utrecht Ave (N)|New Utrecht Av (N)/62 St (D)|Coney Is-bound|2017-07-31|2019-07-01
+57|62|Bk|Other Brooklyn Transfer|West 8 St-New York Aquarium (F,Q)|West 8 St-New York Aquarium (F,Q)|Both|2014-11-21|2014-12-01
+605|68|M|Broadway/7 Av|168 St (1)|168 St (A,C,1)|Both|2019-01-02|2019-12-21
+224|71|M|63 St. (Manhattan)|57 St (F)|57 St (F)|Both|2018-07-09|2018-12-19
+160|72|M|8 Ave./Central Pk. W.|72 St (B,C)|72 St (B,C)|Both|2018-05-07|2018-10-04
+158|73|M|8 Ave./Central Pk. W.|86 St (B,C)|86 St (B,C)|Both|2018-06-04|2018-10-26
+155|74|M|8 Ave./Central Pk. W.|Cathedral Pkwy-110 St (B,C)|Cathedral Pkwy-110 St (B,C)|Both|2018-04-09|2018-09-02
