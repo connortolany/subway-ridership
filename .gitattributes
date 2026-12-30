@@ -1,0 +1,2 @@
+*.sql linguist-detectable
+*.soql linguist-language=SQL linguist-detectable
